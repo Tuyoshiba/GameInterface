@@ -1,0 +1,26 @@
+{
+  "Reading": {
+    "name": "Reading",
+    "current": 370,
+    "total": 500,
+    "unit": "pages"
+  },
+  "Training": {
+    "name": "Training",
+    "current": 0,
+    "total": 100,
+    "unit": "sessions"
+  },
+  "Learning": {
+    "name": "Learning",
+    "current": 0,
+    "total": 200,
+    "unit": "hours"
+  },
+  "Programming": {
+    "name": "Programming",
+    "current": 0,
+    "total": 1000,
+    "unit": "lines"
+  }
+}
